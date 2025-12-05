@@ -2,7 +2,7 @@
 
 Plataforma SkAI Cloud es una consultoría especializada en la integración de sistemas empresariales críticos, proporcionando una solución unificada que abarca Facturación, Ventas, Inventario, CRM y una capa avanzada de Inteligencia Artificial para el soporte de decisiones.
 
-Somos una empresa unipersonal constituida en Bolivia (Matrícula de Comercio SEPREC N° 691991031) y operamos en colaboración técnica con SkyPoint LLC.
+Somos una empresa unipersonal constituida en Bolivia (con Matrícula de Comercio SEPREC) y operamos en colaboración técnica con SkyPoint LLC.
 
 ## 🌟 Visión del Proyecto
 
